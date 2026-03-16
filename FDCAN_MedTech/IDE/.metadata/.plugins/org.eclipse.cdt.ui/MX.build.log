@@ -1,0 +1,10 @@
+09:45:40 **** Incremental Build of configuration Debug for project MX ****
+make -j16 all 
+arm-none-eabi-size  MX.elf 
+   text	   data	    bss	    dec	    hex	filename
+  48552	     54	   2536	  51142	   c7c6	MX.elf
+Finished building: default.size.stdout
+ 
+
+09:45:40 Build Finished. 0 errors, 0 warnings. (took 245ms)
+

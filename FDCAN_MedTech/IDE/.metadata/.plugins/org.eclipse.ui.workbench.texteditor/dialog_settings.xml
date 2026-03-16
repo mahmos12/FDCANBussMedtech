@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="rx"/>
+		<item value=" dma_irq_counter++;"/>
+		<item value="uint16_t byteOffset"/>
+		<item value="void HAL_D"/>
+		<item value="void HAL_ADC_MspInit"/>
+		<item value="HAL_ADC_ConvCpltCallback"/>
+		<item value="&#x0A;void HAL_DMA_XferCpltCallback(DMA_HandleTypeDef *hdma)&#x0A;{&#x0A;    if(hdma == &amp;hdma_adc3)&#x0A;    {&#x0A;        BSP_"/>
+		<item value="HAL_DMA_XferCpltCallback"/>
+		<item value="void HAL_DMA_X"/>
+		<item value="__HAL_LINKDMA(hadc,DMA_Handle,hdma_adc3);"/>
+		<item value="/* USER CODE BEGIN Header */"/>
+		<item value="/* USER CODE BEGIN 4 */"/>
+		<item value="void BDMA_Channel0_IRQHandler(vo"/>
+		<item value="void BDMA_Channel0_IRQHandler(void)void BDMA_Channel0_IRQHandler(void)"/>
+		<item value="HAL_NVIC_SetPriority(BDMA_Channel0_IRQn, 0, 0)"/>
+	</list>
+</section>
